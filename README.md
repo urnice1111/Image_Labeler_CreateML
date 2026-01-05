@@ -1,6 +1,5 @@
+![Python tool for preparing image datasets for Apple's CreateML object detection training.](image.png)
 # CreateML Image Labeler
-
-A Python tool for preparing image datasets for Apple's CreateML object detection training.
 
 ## Features
 
